@@ -1,0 +1,5 @@
+{
+  "app_id": null,
+  "competitors": [],
+  "notes": "Add your app's App Store ID and competitor app IDs here. Format: { \"app_id\": \"123456789\", \"name\": \"Competitor Name\" }. The KEYWORD_RESEARCH skill uses these for competitor analysis. Add competitors manually or drop a file in agents/aso-growth/data/imports/."
+}

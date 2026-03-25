@@ -1,0 +1,28 @@
+{
+  "last_updated": null,
+  "tiers": {
+    "tier_1": [],
+    "tier_2": [],
+    "tier_3": []
+  },
+  "all_supported_locales": [
+    "us", "gb", "au", "ca",
+    "de", "at", "ch",
+    "fr",
+    "es", "mx",
+    "pt", "br",
+    "it",
+    "nl",
+    "ja",
+    "ko",
+    "zh",
+    "tw",
+    "tr",
+    "ru",
+    "ar",
+    "sv", "no", "da", "fi",
+    "th", "id", "ms", "vi",
+    "pl", "cs", "ro", "hu", "uk"
+  ],
+  "notes": "Tiers are populated by KEYWORD_SCORING skill based on RevenueCat revenue data. tier_1 = top 5 revenue locales, tier_2 = locales 6-15, tier_3 = remaining. Until first scoring run, all locales are treated as tier_1 for initial research."
+}

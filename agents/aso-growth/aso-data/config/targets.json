@@ -1,0 +1,21 @@
+{
+  "mrr_target": null,
+  "mrr_currency": "USD",
+  "baseline_date": null,
+  "baselines": {
+    "avg_keyword_rank": null,
+    "weekly_organic_installs": null,
+    "impression_to_install_cvr": null,
+    "monthly_mrr": null
+  },
+  "targets": {
+    "avg_keyword_rank": 10,
+    "weekly_organic_installs_increase_pct": 40,
+    "cvr_increase_pct": 25
+  },
+  "locale_tier_thresholds": {
+    "tier_1_min_revenue_pct": 10,
+    "tier_2_min_revenue_pct": 2
+  },
+  "notes": "Fill in mrr_target and baselines before first run. Baselines are captured from the first PERFORMANCE_MONITORING cycle if left null."
+}
